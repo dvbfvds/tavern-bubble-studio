@@ -29,5 +29,3 @@ https://github.com/dvbfvds/tavern-bubble-studio
 ```
 
 参考 ClameCyrus 的《线上聊天气泡 通用版 v15.8》。
-
-来源：[tavern-chat-bubbles](https://github.com/1842a-droid/tavern-chat-bubbles)。
